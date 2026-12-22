@@ -1,0 +1,8 @@
+{
+  "name": "Luxury Furniture & Interior Brands in Dubai | MERISE",
+  "description": "Discover luxury interior products and international luxury home brands at MERISE, Dubai: furniture, kitchens, glass doors, windows, and appliances.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
